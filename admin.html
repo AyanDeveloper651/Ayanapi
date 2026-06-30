@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AYAN API - Admin Panel</title>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    
+    body {
+      background: #0f172a;
+      color: #fff;
+    }
+    
+    /* Navbar */
+    
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+      background: #111827;
+      box-shadow: 0 0 15px cyan;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+    
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: cyan;
+    }
+    
+    .menu {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    
+    .menu a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: .3s;
+    }
+    
+    .menu a:hover {
+      color: cyan;
+    }
+    
+    /* Header */
+    
+    .header {
+      text-align: center;
+      padding: 25px;
+      font-size: 30px;
+      font-weight: bold;
+    }
+    
+    /* Container */
+    
+    .container {
+      width: 95%;
+      max-width: 1200px;
+      margin: auto;
+      padding-bottom: 30px;
+    }
+    
+    /* Card */
+    
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 15px cyan;
+    }
+    
+    .card h2 {
+      margin-bottom: 15px;
+      color: cyan;
+    }
+    
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+    
+    .box {
+      background: #0f172a;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      border: 1px solid cyan;
+    }
+    
+    .box h3 {
+      font-size: 30px;
+      color: cyan;
+      margin-bottom: 10px;
+    }
+    
+    .online {
+      color: #00ff66;
+      font-weight: bold;
+    }
+    
+    /* Table */
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    
+    th,
+    td {
+      padding: 12px;
+      border: 1px solid #334155;
+      text-align: center;
+    }
+    
+    th {
+      background: cyan;
+      color: black;
+    }
+    
+    button {
+      width: 100%;
+      padding: 14px;
+      margin-top: 10px;
+      background: cyan;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    
+    button:hover {
+      background: #00bcd4;
+    }
+    
+    @media(max-width:700px) {
+      
+      .menu {
+        justify-content: center;
+      }
+      
+      .logo {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+      }
+      
+    }
+  </style>
+  
+</head>
+
+<body>
+  
+  <nav class="navbar">
+    
+    <div class="logo">🚀 AYAN API</div>
+    
+    <div class="menu">
+      <a href="index.html">🏠 Home</a>
+      <a href="dashboard.html">📊 Dashboard</a>
+      <a href="docs.html">📚 Docs</a>
+      <a href="profile.html">👤 Profile</a>
+      <a href="settings.html">⚙️ Settings</a>
+      <a href="contact.html">📞 Contact</a>
+      <a href="about.html">ℹ️ About</a>
+      <a href="admin.html">👨‍💼 Admin</a>
+    </div>
+    
+  </nav>
+  
+  <div class="header">
+    👨‍💼 AYAN API ADMIN PANEL
+  </div>
+  
+  <div class="container">
+    
+    <div class="card">
+      
+      <h2>📊 Statistics</h2>
+      
+      <div class="stats">
+        
+        <div class="box">
+          <h3>1</h3>
+          <p>Total Users</p>
+        </div>
+        
+        <div class="box">
+          <h3>1</h3>
+          <p>API Keys</p>
+        </div>
+        
+        <div class="box">
+          <h3>0</h3>
+          <p>Today's Requests</p>
+        </div>
+        
+        <div class="box">
+          <h3 class="online">🟢</h3>
+          <p>Server Online</p>
+        </div>
+        
+      </div>
+      
+    </div>
+    
+    <div class="card">
+      
+      <h2>👥 User Management</h2>
+      
+      <table>
+        
+        <tr>
+          <th>Name</th>
+          <th>Plan</th>
+          <th>Status</th>
+        </tr>
+        
+        <tr>
+          <td>Ayan</td>
+          <td>Free</td>
+          <td>Active</td>
+        </tr>
+        
+      </table>
+      <button onclick="alert('Create User - Coming Soon 😎')">
+➕ Create User
+</button>
+
+<button onclick="alert('Delete User - Coming Soon 😎')">
+🗑 Delete User
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>🔑 API Keys</h2>
+
+<p><b>Current API Key</b></p>
+
+<div style="background:#0f172a;padding:15px;border-radius:10px;margin-top:10px;border:1px solid cyan;word-break:break-all;">
+AYAN-XXXXXXXXXXXX
+</div>
+
+<button onclick="alert('Generate API - Coming Soon 😎')">
+🔑 Generate New API
+</button>
+
+<button onclick="navigator.clipboard.writeText('AYAN-XXXXXXXXXXXX');alert('API Key Copied ✅')">
+📋 Copy API Key
+</button>
+
+<button onclick="alert('Delete API - Coming Soon 😎')">
+🗑 Delete API
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>⚡ Quick Actions</h2>
+
+<button onclick="location.href='profile.html'">
+👤 My Profile
+</button>
+
+<button onclick="location.href='settings.html'">
+⚙️ Settings
+</button>
+
+<button onclick="location.href='docs.html'">
+📚 API Documentation
+</button>
+
+<button onclick="location.href='dashboard.html'">
+📊 Dashboard
+</button>
+
+<button onclick="location.href='index.html'">
+🏠 Home
+</button>
+
+</div>
+
+</div>
+
+</body>
+</html>

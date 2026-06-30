@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AYAN API Dashboard</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f172a;
+color:#fff;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 20px;
+background:#111827;
+box-shadow:0 0 15px cyan;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:cyan;
+}
+
+.menu{
+display:flex;
+gap:18px;
+flex-wrap:wrap;
+}
+
+.menu a{
+color:#fff;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.menu a:hover{
+color:cyan;
+}
+
+.header{
+text-align:center;
+padding:25px;
+font-size:30px;
+font-weight:bold;
+}
+
+.container{
+width:95%;
+max-width:1200px;
+margin:auto;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+margin-bottom:20px;
+}
+
+.box{
+background:#1e293b;
+padding:20px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 0 15px cyan;
+}
+
+.box h2{
+font-size:30px;
+color:cyan;
+margin-bottom:10px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 15px cyan;
+margin-bottom:20px;
+}
+
+.card h2{
+margin-bottom:15px;
+color:cyan;
+}
+
+.info{
+margin:10px 0;
+font-size:18px;
+}
+
+button{
+width:100%;
+padding:14px;
+margin-top:10px;
+background:cyan;
+border:none;
+border-radius:10px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#00bcd4;
+}
+
+@media(max-width:700px){
+
+.menu{
+justify-content:center;
+}
+
+.logo{
+width:100%;
+text-align:center;
+margin-bottom:10px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">🚀 AYAN API</div>
+
+<div class="menu">
+<a href="index.html">🏠 Home</a>
+<a href="dashboard.html">📊 Dashboard</a>
+<a href="docs.html">📚 Docs</a>
+<a href="profile.html">👤 Profile</a>
+<a href="settings.html">⚙️ Settings</a>
+<a href="admin.html">👨‍💼 Admin</a>
+</div>
+
+</nav>
+
+<div class="header">
+🚀 AYAN API DASHBOARD
+</div>
+
+<div class="container">
+
+<div class="stats">
+
+<div class="box">
+<h2>1</h2>
+<p>API Keys</p>
+</div>
+
+<div class="box">
+<h2>0</h2>
+<p>Requests</p>
+</div>
+
+<div class="box">
+<h2>Free</h2>
+<p>Current Plan</p>
+</div>
+
+<div class="box">
+<h2 style="color:#00ff66;">🟢</h2>
+<p>Server Online</p>
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>👤 User Information</h2>
+
+<div class="info">Username : Ayan</div>
+<div class="info">Email : ayan@example.com</div>
+<div class="info">Plan : Free</div>
+<div class="info">Status : Active</div>
+<button onclick="alert('Generate API - Coming Soon 😎')">
+🔑 Generate New API
+</button>
+
+<button onclick="alert('Delete API - Coming Soon 😎')">
+🗑 Delete API
+</button>
+
+<button onclick="navigator.clipboard.writeText('AYAN-XXXXXXXXXXXX');alert('API Key Copied ✅')">
+📋 Copy API Key
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>⚡ Quick Actions</h2>
+
+<button onclick="location.href='profile.html'">
+👤 My Profile
+</button>
+
+<button onclick="location.href='settings.html'">
+⚙️ Settings
+</button>
+
+<button onclick="location.href='docs.html'">
+📚 API Documentation
+</button>
+
+<button onclick="location.href='contact.html'">
+📞 Contact
+</button>
+
+<button onclick="location.href='about.html'">
+ℹ️ About
+</button>
+
+<button onclick="location.href='admin.html'">
+👨‍💼 Admin Panel
+</button>
+
+<button onclick="location.href='index.html'">
+🚪 Logout
+</button>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AYAN API - Register</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.box{
+width:100%;
+max-width:420px;
+background:#1e293b;
+padding:35px;
+border-radius:20px;
+box-shadow:0 0 20px cyan;
+}
+
+h1{
+text-align:center;
+margin-bottom:25px;
+color:cyan;
+}
+
+input{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+font-size:16px;
+outline:none;
+}
+
+button{
+width:100%;
+padding:15px;
+margin-top:15px;
+background:cyan;
+border:none;
+border-radius:10px;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#00bcd4;
+}
+
+p{
+text-align:center;
+margin-top:20px;
+}
+
+p a{
+color:cyan;
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>📝 Create Account</h1>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email Address">
+
+<input type="password" placeholder="Password">
+
+<input type="password" placeholder="Confirm Password">
+<button onclick="register()">
+📝 Create Account
+</button>
+
+<p>
+Already have an account?
+<a href="login.html">Login</a>
+</p>
+
+<p>
+<a href="index.html">🏠 Back to Home</a>
+</p>
+
+</div>
+
+<script>
+
+function register(){
+
+alert("✅ Registration system will be connected with the backend.");
+
+location.href="login.html";
+
+}
+
+</script>
+
+</body>
+</html>
